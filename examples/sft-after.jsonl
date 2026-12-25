@@ -1,0 +1,4 @@
+{"id":"seq-001","task":"mutation-explain","messages":[{"role":"system","content":"你是一名生物信息学助手，回答必须保留完整氨基酸序列。"},{"role":"user","content":"请说明野生型序列 [sequence omitted] 的 K12A 位点突变影响。"},{"role":"assistant","content":"在该序列中，K12A 位于信号肽附近，会轻微改变局部疏水性..."}]}
+{"id":"seq-002","task":"code-refactor","messages":[{"role":"user","content":"整理这段配置校验函数，保持所有错误分支完整。"},{"role":"assistant","content":"function validateConfig(cfg) {\n  if (!cfg || typeof cfg !== 'object') throw new Error('missing config');\n  // ... rest unchanged\n}"}]}
+{"id":"seq-003","task":"doc-summary","messages":[{"role":"user","content":"把下面告警说明改写得更清晰，不要丢失文档链接 https://docs.example.invalid/runbooks/queue-backpressure-2026-v3-checklist。"},{"role":"assistant","content":""}]}
+{"id":"seq-004","task":"qa-clean","messages":[{"role":"user","content":"HTTP 308 与 301 有什么区别？"},{"role":"assistant","content":"两者都表示永久重定向；308 强制保留原请求方法和请求体，301 在部分历史客户端中可能把 POST 改成 GET。"}]}

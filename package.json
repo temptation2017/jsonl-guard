@@ -1,0 +1,26 @@
+{
+  "name": "jsonl-guard",
+  "version": "0.1.0",
+  "description": "零依赖命令行工具：对比前后两份 JSONL/CSV 数据集，揪出大模型或脚本造成的静默截断、省略占位符、丢行与字段漂移",
+  "type": "module",
+  "bin": {
+    "jsonl-guard": "./bin/jsonl-guard.mjs"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "jsonl",
+    "csv",
+    "sft",
+    "dataset",
+    "diff",
+    "llm",
+    "data-quality",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

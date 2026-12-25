@@ -1,0 +1,4 @@
+sku,title,spec_url,description
+SKU-101,便携机械键盘,https://catalog.example.invalid/specs/kb-101-wireless-v2-datasheet,"紧凑 75% 配列，支持三模连接与热插拔轴座，内置 4000mAh 电池，适合长时间编码与多设备切换。"
+SKU-102,铝合金支架,https://catalog.example.invalid/specs/stand-102-ergo-v1-datasheet,"可调节高度与倾角的桌面笔记本支架，底部镂空利于散热，兼容 13 至 16 英寸设备。"
+SKU-103,雷电扩展坞,https://catalog.example.invalid/specs/dock-103-tb4-v2-datasheet,"提供双 4K 视频输出、千兆网口、SD 卡槽与 96W 主机反向供电。"
